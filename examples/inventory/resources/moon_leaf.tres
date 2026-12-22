@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemDefinition" format=3 uid="uid://dxgca75gygm5k"]
+
+[ext_resource type="Script" uid="uid://c6idot76bipf3" path="res://addons/modular_game_systems/modules/inventory/data/ItemDefinition.gd" id="1_pykey"]
+
+[resource]
+script = ExtResource("1_pykey")
+item_id = "moon_leaf"
+display_name = "Moon Leaf"
+description = "A pale leaf that glows softly under moonlight."
+metadata/_custom_type_script = "uid://c6idot76bipf3"
