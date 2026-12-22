@@ -1,0 +1,12 @@
+# Godot 4+
+.godot/
+.import/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
