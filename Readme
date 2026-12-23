@@ -1,6 +1,0 @@
-Godot Modular Repository
-
-This library is meant to contain modular elements for the creation of games and apps in Godot. Elements in this library should be able to be used as building blocks for Godot games to allow for a starting point for basic plug and play games.
-
-- Modular elements: examples - inventory system, player stat, dialogue, quest
-- Connector elements: defined - elements that allow different modular elements to communicate and connect
