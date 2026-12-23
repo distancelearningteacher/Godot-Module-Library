@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StatDefinition" format=3 uid="uid://bl8x5fwatsxhx"]
+
+[ext_resource type="Script" uid="uid://bci46lcav1t38" path="res://addons/modular_game_systems/modules/player_stats/data/StatDefinition.gd" id="1_pb8ok"]
+
+[resource]
+script = ExtResource("1_pb8ok")
+stat_id = "strength"
+display_name = "Strength"
+description = "The character's physical power.	"
+metadata/_custom_type_script = "uid://bci46lcav1t38"

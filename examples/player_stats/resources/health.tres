@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="StatDefinition" format=3 uid="uid://c7ir1mabh55mj"]
+
+[ext_resource type="Script" uid="uid://bci46lcav1t38" path="res://addons/modular_game_systems/modules/player_stats/data/StatDefinition.gd" id="1_hoviv"]
+
+[resource]
+script = ExtResource("1_hoviv")
+stat_id = "health"
+display_name = "Health"
+description = "The character's current health."
+starting_value = 100.0
+metadata/_custom_type_script = "uid://bci46lcav1t38"

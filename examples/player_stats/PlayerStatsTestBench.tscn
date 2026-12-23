@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://decmotxb6p5i"]
+
+[ext_resource type="Script" uid="uid://1ng1tcf56gur" path="res://examples/player_stats/player_stats_test_bench.gd" id="1_8jhwo"]
+
+[node name="PlayerStatsTestBench" type="Node" unique_id=21425605]
+script = ExtResource("1_8jhwo")
