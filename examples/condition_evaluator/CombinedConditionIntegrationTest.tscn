@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://caybeeussktqa"]
+
+[ext_resource type="Script" uid="uid://duqn7h8d2xgot" path="res://examples/condition_evaluator/CombinedConditionIntegrationTest.gd" id="1_wmwpn"]
+
+[node name="CombinedConditionIntegrationTest" type="Node" unique_id=1300686135]
+script = ExtResource("1_wmwpn")
