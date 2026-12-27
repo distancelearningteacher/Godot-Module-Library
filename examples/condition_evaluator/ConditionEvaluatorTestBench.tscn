@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c4sccskoubwv3"]
+
+[ext_resource type="Script" uid="uid://bigu64ukcoijf" path="res://examples/condition_evaluator/ConditionEvaluatorTestBench.gd" id="1_lilig"]
+
+[node name="ConditionEvaluatorTestBench" type="Node" unique_id=1290329477]
+script = ExtResource("1_lilig")
