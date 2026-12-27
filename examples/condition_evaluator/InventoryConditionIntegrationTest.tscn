@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dy64wtehbtxgr"]
+
+[ext_resource type="Script" uid="uid://cnddntgvdls6y" path="res://examples/condition_evaluator/InventoryConditionIntegrationTest.gd" id="1_2dxeb"]
+
+[node name="InventoryConditionIntegrationTest" type="Node2D" unique_id=1968062187]
+script = ExtResource("1_2dxeb")
