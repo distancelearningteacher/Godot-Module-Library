@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bnfynylmmik4m"]
+
+[ext_resource type="Script" uid="uid://b28unjlk0vs66" path="res://examples/event_bridge/EventBridgeTestBench.gd" id="1_b0wkx"]
+
+[node name="EventBridgeTestBench" type="Node" unique_id=226230001]
+script = ExtResource("1_b0wkx")
