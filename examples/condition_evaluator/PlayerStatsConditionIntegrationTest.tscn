@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://beqm1irr37ph8"]
+
+[ext_resource type="Script" uid="uid://drh5oigufsdgu" path="res://examples/condition_evaluator/PlayerStatsConditionIntegrationTest.gd" id="1_03h5w"]
+
+[node name="PlayerStatsConditionIntegrationTest" type="Node" unique_id=843868902]
+script = ExtResource("1_03h5w")
